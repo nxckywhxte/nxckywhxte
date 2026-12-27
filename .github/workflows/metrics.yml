@@ -9,7 +9,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: stalomeow/metrics@edcae0f874d69e509d25ddd5e750a2f41cd54e10
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: nxckywhxte
@@ -19,4 +19,6 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
           plugin_achievements: yes
+          repositories: yes           
+          repositories_forks: yes
           filename: github-metrics.svg
